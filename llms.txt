@@ -5,7 +5,7 @@ Official website of the Intelligent Computing Systems Laboratory (ICSLab), Schoo
 ## English
 
 - [Home](https://www.nise.ac.cn/): Laboratory overview, research lines, news, and representative projects
-- [Research Directions](https://www.nise.ac.cn/research): Sensing and edge–end systems (microcomputing, microcommunication, energy management), ultra-low-power and embodied visual perception, vision-to-semantics, endpoint and edge AI inference, and security & information applications
+- [Research Directions](https://www.nise.ac.cn/research): Sensing and edge–end systems (microcomputing, microcommunication, energy management), ultra-low-power and embodied visual perception, Sensor-to-Semantics, endpoint and edge AI inference, and security & information applications
 - [News](https://www.nise.ac.cn/news): Research and publication updates
 - [People](https://www.nise.ac.cn/people): Faculty, research assistants, students, and alumni
 - [Publications](https://www.nise.ac.cn/publication): Selected research publications
